@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funding Tool</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <div class="brand">
+          <img class="brand-logo" src="../icons/jarstack-logo-192.png" alt="" />
+          <div>
+        <p class="eyebrow">Page questionnaire reader</p>
+            <h1>Funding Tool</h1>
+          </div>
+        </div>
+      </header>
+
+      <div class="session-controls">
+        <button id="start-questionnaire" type="button">Start new questionnaire</button>
+        <button id="delete-all" class="delete-all" type="button" disabled>Delete all questions</button>
+      </div>
+      <div class="export-controls">
+        <button id="download-markdown" class="secondary" type="button" disabled>Download Markdown</button>
+        <button id="download-word" class="secondary" type="button" disabled>Download Word (.docx)</button>
+        <button id="copy-all" class="secondary" type="button" disabled>Copy all questions</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <section id="questions" class="questions" aria-live="polite"></section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
